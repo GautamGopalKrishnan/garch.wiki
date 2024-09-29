@@ -1,6 +1,6 @@
 # GARCH
 
-Generalized autoregressive conditional heteroscedasticity (GARCH) is a model to estimate volatilities. An important application for using such models is predicting stock prices in the future (by various methods such as Monte Carlo simulations). Details about this can be found in a related project [here](https://github.com/GautamGopalKrishnan/montecarlo) on github.
+Generalized autoregressive conditional heteroscedasticity (GARCH) is a model to estimate volatilities. An important application for using such models is predicting stock prices in the future (by methods such as Monte Carlo simulations). Details about this can be found in a related project [here](https://github.com/GautamGopalKrishnan/montecarlo) on github.
 
 The GARCH(1,1) model was proposed by Bollerslev in 1986. A related but simpler model is the Exponential Weighted Moving Average (EWMA).
 
